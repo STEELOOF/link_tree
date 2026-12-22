@@ -2,19 +2,19 @@
 /* COLORS                         */
 /* ------------------------------ */
 *{
-    color: black;
-    background-color: steelblue;
+    color: white;
+    background-color: black;
 }
 :root {
     --white: #ffffff;
     --text: #0f172a;        /* name text (17:1 on white) */
     --muted: #475569;       /* tagline + footer (7.5:1 on white) */
     --border: #d6dde8;      /* thin lines */
-    --blue: blue;        /* main button color (6.7:1 with white text) */
+    --blue: indigo;        /* main button color (6.7:1 with white text) */
     --blue-indigo: indigo;  /* lighter blue for gradients (5.2:1 with white text) */
     --blue-dark: #00008B ;     /* button hover fill (14:1 with white text) */
-    --sky: #e8f0fe;         /* soft blue background tint */
-       --blue-light: #6366f1;
+    --sky: #000000;         /* soft blue background tint */
+    --blue-light: #6366f1;
 }
 
 /* ------------------------------ */
